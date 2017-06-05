@@ -1,6 +1,6 @@
 ### **Welcome to the SCRABBLE_CHALLENGE wiki!**
 
-![scrabble game](http://unisci24.com/data_images/wlls/44/323253-scrabble.jpg)
+![scrabble game](http://unisci24.com/data_images/wlls/44/323253-scrabble.jpg)![scrabble](http://unisci24.com/data_images/wlls/44/323253-scrabble.jpg)
 
 Do you want to thwart your friend who has thrown a gauntlet on you for scrabble?
 
