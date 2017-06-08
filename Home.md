@@ -1,4 +1,4 @@
-### **Welcome to the SCRABBLE_CHALLENGE wiki!**
+### **Welcome to the [SCRABBLE CHALLENGE](https://github.com/dishak11/SCRABBLE_CHALLENGE) wiki!**
 
 ![](http://unisci24.com/data_images/wlls/44/323253-scrabble.jpg)
 
